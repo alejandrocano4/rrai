@@ -1791,6 +1791,20 @@
       "estado": "Tensión creciente",
       "accion": "Vigilancia activa",
       "color": "#BA7517"
+    },
+    {
+      "fecha": "2026-12-12",
+      "rrai": 70,
+      "m1": 70,
+      "m2": 42,
+      "ppcp": 76.5,
+      "varianza": 26.3,
+      "vix": 19.0,
+      "cape": 37.8,
+      "convergencia": false,
+      "estado": "Tensión creciente",
+      "accion": "Vigilancia activa",
+      "color": "#BA7517"
     }
   ],
   "parametros": {
@@ -1801,6 +1815,6 @@
     "gamma": 0.15,
     "umbral": 60,
     "activos": 33,
-    "ultima_actualizacion": "2026-12-11"
+    "ultima_actualizacion": "2026-12-12"
   }
 }
